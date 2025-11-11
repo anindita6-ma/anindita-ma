@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Animated Showcase</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner"> 
+    <div class="container">
+      <h1 class="site-title">Main Heading — Showcase Page</h1>
+      <button id="themeToggle" class="btn small">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h2 class="hero-title" data-animate>Welcome to the animated page</h2>
+        <p class="lead" data-animate>This demo includes heading styles, paragraphs, an image gallery, reveal-on-scroll and interactive effects.</p>
+        <a class="btn" href="#gallery" data-animate>See gallery</a>
+      </div>
+    </section>
+
+    <section class="content container">
+      <article class="card" data-animate>
+        <h2>Section Heading</h2>
+        <p>Example paragraph showing text styling. Resize the window to see responsive heading sizes and fluid typography.</p>
+      </article>
+
+      <article class="card" data-animate>
+        <h3>Another Heading</h3>
+        <p>Small explanatory paragraph with subtle animation and hover interactions on gallery items below.</p>
+      </article>
+    </section>
+
+    <section id="gallery" class="gallery container">
+      <h2 data-animate>Image Gallery</h2>
+      <p data-animate>Click any image to view larger. Hover to see tilt/scale.</p>
+      <div class="grid">
+        <figure class="tile" data-src="https://picsum.photos/id/1015/1200/800"><img src="https://picsum.photos/id/1015/400/250" alt="Mountains"><figcaption>Mountains</figcaption></figure>
+        <figure class="tile" data-src="https://picsum.photos/id/1025/1200/800"><img src="https://picsum.photos/id/1025/400/250" alt="Puppy"><figcaption>Puppy</figcaption></figure>
+        <figure class="tile" data-src="https://picsum.photos/id/1035/1200/800"><img src="https://picsum.photos/id/1035/400/250" alt="Forest"><figcaption>Forest</figcaption></figure>
+        <figure class="tile" data-src="https://picsum.photos/id/1043/1200/800"><img src="https://picsum.photos/id/1043/400/250" alt="City"><figcaption>City</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Footer paragraph: credits, copyright, or contact info.</p>
+    </div>
+  </footer>
+
+  <!-- Image modal -->
+  <div id="imgModal" class="modal" aria-hidden="true">
+    <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+    <img id="modalImg" alt="">
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
